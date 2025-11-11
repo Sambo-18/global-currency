@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlobalCurrency - Convertisseur de devises</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-animation"></div>
+  
+  <header>
+    <div class="header-content">
+      <h1>💱 GlobalCurrency</h1>
+      <p>Consultez les taux et convertissez vos devises en temps réel</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="converter">
+      <div class="card">
+        <h2>Convertisseur de devises</h2>
+        <div class="converter-box">
+          <div class="input-group">
+            <input type="number" id="amount" placeholder="Entrez un montant" value="10000">
+          </div>
+          <div class="currency-selectors">
+            <select id="from-currency"></select>
+            <div class="swap-icon">⇄</div>
+            <select id="to-currency"></select>
+          </div>
+          <button id="convert-btn" class="convert-button">
+            <span>Convertir</span>
+            <div class="button-loader"></div>
+          </button>
+        </div>
+        <div class="result" id="result">
+          <div class="result-placeholder">Résultat : --</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rates">
+      <div class="card">
+        <h2>Taux de change actuels (USD)</h2>
+        <div class="table-container">
+          <table id="rates-table">
+            <thead>
+              <tr>
+                <th>Devise</th>
+                <th>Symbole</th>
+                <th>Taux</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 GlobalCurrency | Développé par SAMBO BEKONDE HERMAN</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
